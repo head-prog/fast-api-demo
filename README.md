@@ -19,6 +19,7 @@ A simple FastAPI application demonstrating GET and POST endpoints for product ma
    ```
 
 2. **Install dependencies:**
+
    ```bash
    pip install fastapi uvicorn
    ```
